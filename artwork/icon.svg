@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1024" height="1024">
+<defs><linearGradient id="purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A974FC"/><stop offset="1" stop-color="#5E28C8"/></linearGradient>
+<clipPath id="tile"><rect width="100" height="100" rx="22.4"/></clipPath></defs>
+<g clip-path="url(#tile)"><rect width="100" height="100" fill="url(#purple)"/>
+<g transform="rotate(135 50.0 50.0)">
+<circle cx="50.0" cy="50.0" r="47.0" fill="#2A0F66" fill-opacity="0.28"/>
+<clipPath id="moon"><path d="M 50.0 3.0 A 47.0 47.0 0 0 1 50.0 97.0 A 15.666666666666668 47.0 0 0 0 50.0 3.0 Z"/></clipPath>
+<path d="M 50.0 3.0 A 47.0 47.0 0 0 1 50.0 97.0 A 15.666666666666668 47.0 0 0 0 50.0 3.0 Z" fill="#FFFFFF"/>
+<path d="M 50.0 3.0 A 47.0 47.0 0 0 1 50.0 97.0 A 15.666666666666668 47.0 0 0 0 50.0 3.0 Z" fill="none" stroke="#70C8FF" stroke-width="5.4" clip-path="url(#moon)"/>
+</g><circle cx="78.5" cy="7.4" r="1.2" fill="#70C8FF"/><circle cx="88.2" cy="11.8" r="2.4" fill="#70C8FF"/><circle cx="93" cy="22.4" r="1.5" fill="#70C8FF"/></g></svg>
